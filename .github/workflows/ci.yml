@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara526
+          ./bin/ara526 --version
+          node --test tests/*.test.ts
+          ./bin/ara526 demo
+          ./bin/ara526 grafico /tmp/ara526-grafico.svg
+          diff assets/grafico.svg /tmp/ara526-grafico.svg
+          ./bin/ara526 comparar exemplo/imoveis-exemplo.json
+          ./bin/ara526 financiar 420000 84000 10.5 360
