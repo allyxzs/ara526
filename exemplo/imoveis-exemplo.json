@@ -1,0 +1,46 @@
+[
+  {
+    "nome": "Apto Centro 68m² (fictício)",
+    "preco": 420000,
+    "areaM2": 68,
+    "quartos": 2,
+    "banheiros": 1,
+    "vagas": 1,
+    "condominioMes": 650,
+    "iptuAno": 1800,
+    "aluguelMes": 2100
+  },
+  {
+    "nome": "Apto Jardim 92m² (fictício)",
+    "preco": 610000,
+    "areaM2": 92,
+    "quartos": 3,
+    "banheiros": 2,
+    "vagas": 2,
+    "condominioMes": 980,
+    "iptuAno": 2600,
+    "aluguelMes": 2900
+  },
+  {
+    "nome": "Casa Vila 140m² (fictícia)",
+    "preco": 780000,
+    "areaM2": 140,
+    "quartos": 3,
+    "banheiros": 2,
+    "vagas": 2,
+    "condominioMes": 0,
+    "iptuAno": 3400,
+    "aluguelMes": 3400
+  },
+  {
+    "nome": "Studio Perto do Metrô 34m² (fictício)",
+    "preco": 310000,
+    "areaM2": 34,
+    "quartos": 1,
+    "banheiros": 1,
+    "vagas": 0,
+    "condominioMes": 520,
+    "iptuAno": 950,
+    "aluguelMes": 1750
+  }
+]
